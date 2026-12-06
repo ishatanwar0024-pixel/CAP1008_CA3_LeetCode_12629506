@@ -9,11 +9,12 @@ void moveZeroes(int* nums, int numsSize) {
 
             nums[j] = nums[i];
 
-            j++;
+            j++;    // j==3, output abhi tak [1,3,13,3,12] 
         }
     }
 
-    while(j < numsSize) {
+    while(j < numsSize)
+{
 
         nums[j] = 0;
 
